@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sweet Bakery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <h2>Sweet Bakery</h2>
+
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="login.html">Login</a>
+          <a href="register.html">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Welcome to Sweet Bakery!</h1>
+
+        <p>Delicious sweets, made with love.</p>
+
+        <a href="products.html" class="button"> Explore Products </a>
+      </section>
+
+      <section class="slider">
+        <h2>Discover Our Bakery</h2>
+
+        <div class="slide">
+          <h3 id="slide-title">Fresh Cakes</h3>
+          <p id="slide-text">Enjoy our delicious homemade cakes.</p>
+        </div>
+
+        <button onclick="previousSlide()">Previous</button>
+        <button onclick="nextSlide()">Next</button>
+      </section>
+
+      <section class="best-sellers">
+        <h2>Our Best Sellers</h2>
+
+        <div class="products">
+          <article class="product">
+            <h3>Chocolate Cake</h3>
+            <p>Rich chocolate and fresh cream.</p>
+            <p>Price: €25</p>
+          </article>
+
+          <article class="product">
+            <h3>Strawberry Cake</h3>
+            <p>Fresh strawberries and cream.</p>
+            <p>Price: €20</p>
+          </article>
+
+          <article class="product">
+            <h3>Chocolate Cupcakes</h3>
+            <p>Small and delicious cupcakes.</p>
+            <p>Price: €3</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Sweet Bakery. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
