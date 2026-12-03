@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  color: #4b3028;
+}
+
+header {
+  background-color: white;
+  padding: 20px 40px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  color: #9b6045;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #4b3028;
+}
+
+.menu a:hover {
+  color: #c27b5a;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f5dfd0;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #814c37;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #9b6045;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.slider {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.slide {
+  background-color: #f1d9c9;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+button {
+  background-color: #9b6045;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+.best-sellers {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 220px;
+}
+
+footer {
+  background-color: #4b3028;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
+
+.register-form {
+  width: 90%;
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.register-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register-form input,
+.register-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.register-form input[type="radio"],
+.register-form input[type="checkbox"] {
+  width: auto;
+}
+
+.register-form button {
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .register-form {
+    width: 85%;
+  }
+}
