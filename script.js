@@ -46,3 +46,11 @@ function registerUser(event) {
 
   alert("Registration successful! Welcome to Sweet Bakery.");
 }
+
+function changeTheme() {
+  document.body.classList.toggle("dark-mode");
+}
+
+function welcomeMessage() {
+  alert("Welcome to Sweet Bakery! Enjoy our delicious sweets.");
+}
