@@ -1,0 +1,90 @@
+.login-section {
+  width: 90%;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fce4ec;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-section h2 {
+  color: #e75480;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.login-section p {
+  color: #684b45;
+  margin-bottom: 20px;
+}
+
+.login-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-section input[type="email"],
+.login-section input[type="password"] {
+  padding: 12px;
+  border: 1px solid #e75480;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  background-color: #ffffff;
+}
+
+.login-section input:focus {
+  border: 2px solid #e75480;
+}
+
+.login-section label {
+  color: #684b45;
+  text-align: left;
+  font-size: 14px;
+}
+
+.login-section input[type="checkbox"] {
+  accent-color: #e75480;
+}
+
+.login-section button {
+  padding: 12px;
+  background-color: #e75480;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-section button:hover {
+  background-color: #d6336c;
+}
+
+.login-section a {
+  color: #e75480;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-section a:hover {
+  color: #d6336c;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .login-section {
+    width: 85%;
+    padding: 20px;
+    margin: 30px auto;
+  }
+
+  .login-section h2 {
+    font-size: 22px;
+  }
+}

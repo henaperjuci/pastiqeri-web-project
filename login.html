@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Login - Sweet Bakery</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="login-style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <h2>Sweet Bakery</h2>
+
+        <div class="menu">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="offers.html">Offers</a>
+          <a href="login.html">Login</a>
+          <a href="register.html">Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Welcome Back!</h1>
+        <p>We are happy to see you again at Sweet Bakery.</p>
+      </section>
+
+      <section class="login-section">
+        <h2>Login to Your Account</h2>
+
+        <p>Enter your details to continue.</p>
+
+        <form onsubmit="loginUser(event)">
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            required
+          />
+
+          <label>
+            <input type="checkbox" />
+            Remember Me
+          </label>
+
+          <button type="submit">Login</button>
+        </form>
+
+        <p>
+          Don't have an account?
+          <a href="register.html">Register here</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Sweet Bakery. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
