@@ -215,3 +215,67 @@ footer {
   background-color: #403535;
   color: white;
 }
+
+.product button {
+  background-color: #b76e79;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product button:hover {
+  background-color: #8f4f5a;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product {
+  overflow: hidden;
+}
+
+.product img:hover {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+.offers {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product {
+  width: 250px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.menu a[href="offers.html"] {
+  color: #e75480;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.menu a[href="offers.html"]:hover {
+  color: #ff1493;
+  transform: scale(1.1);
+}
+.hero h1 {
+  color: #e75480;
+  font-weight: 800;
+}

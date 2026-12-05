@@ -54,3 +54,7 @@ function changeTheme() {
 function welcomeMessage() {
   alert("Welcome to Sweet Bakery! Enjoy our delicious sweets.");
 }
+
+function showOffer(product) {
+  alert("Special offer for " + product + "!");
+}
